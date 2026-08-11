@@ -1,3 +1,5 @@
+
+
 # Synthesys (Geo-AI Feasibility & Prediction)
 
 A Next.js + FastAPI application that estimates **location feasibility** for small businesses using lightweight **AI/ML** and **geospatial** signals. Enter a candidate site (latitude/longitude), a radius, and your business type (e.g., Cafe, Gym). The app computes **Demand**, **Competition**, and **Risk**, explains the results, and provides an overall **Business Feasibility Score (BFS)**, recommendations, and charts.
@@ -112,7 +114,7 @@ flowchart LR
 
 **Frontend**
 
-- Next.js 15 (App Router), React 18, TypeScript
+- Next.js 15 (App Router), React 19, TypeScript
 - Tailwind CSS, shadcn/ui, sonner (toasts)
 - react-hook-form + zod (forms & validation)
 - Leaflet + react-leaflet (map), Recharts (charts)
